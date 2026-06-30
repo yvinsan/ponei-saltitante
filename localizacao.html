@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="img/background/fav-icon.png">
+    <title>O Mapa da Terra Média</title>
+
+    <!-- MUDANÇA 1: Bootstrap padronizado na versão 5.3.0 (mesma das suas páginas) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+
+    <!-- MUDANÇA 2: Importei as Google Fonts (Cinzel + Open Sans) que seu estilo.css usa.
+         Sem isso, as fontes medievais não apareciam. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Open+Sans:wght@400;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- MUDANÇA 3: Apontando pro CSS do grupo (css/estilo.css) em vez do style.css dele.
+         É o que faz a página assumir a identidade visual da taverna. -->
+    <link rel="stylesheet" href="css/estilo.css?v=5">
+
+</head>
+
+<body>
+
+    <!-- MUDANÇA 4: Navbar idêntica à das suas páginas (index.html / cardapio.html).
+         Tirei as classes "navbar-dark bg-dark" que ele tinha, porque elas brigavam
+         com o marrom #3E2723 do seu CSS. Também troquei "Envie um Corvo" por
+         "Envie um Corvo" pra ficar fiel à decisão do grupo.
+         A classe "active" continua em "O Mapa da Terra Média" porque é a página atual. -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">🍺 O Pônei Saltitante</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">A Taverna</a></li>
+                    <li class="nav-item"><a class="nav-link" href="cardapio.html">O Banquete</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sobre.html">Nossa Saga</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="localizacao.html">O Mapa
+                            da Terra Média</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contato.html">Envie um Corvo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="eventos.html">Galeria de Eventos</a></li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- MUDANÇA 5: Envolvi o conteúdo num <main> pra ficar igual ao padrão das suas páginas.
+         Não muda nada visual, mas é boa prática (acessibilidade + semântica). -->
+    <main>
+
+        <div class="container my-4">
+
+            <!-- Título da página. Seu CSS já estiliza main h1 com a borda dourada dupla. -->
+            <div class="text-center my-4">
+                <h1>O Mapa da Terra Média</h1>
+                <!-- AJUSTE: class="lead" do Bootstrap aumenta a fonte do parágrafo
+                     (~20px em vez de 16px) e dá mais presença visual.
+                     É a mesma classe usada no hero da home. -->
+                <p class="lead">Encontre o caminho até a Taverna O Pônei Saltitante.</p>
+            </div>
+
+            <!-- MUDANÇA 6: Aqui tava o bug da estrutura — a <div class="row"> abria
+                 e nunca fechava antes do bloco "Envie uma mensagem aos mensageiros".
+                 Agora a row tem só os dois col-md-6 dentro, e o bloco social fica
+                 separado, depois que a row fecha. -->
+            <div class="row">
+
+                <!-- Coluna da Esquerda (Informações) -->
+                <div class="col-md-6 d-flex flex-column gap-4">
+
+                    <!-- Bloco de Endereço -->
+                    <div>
+                        <h2>Endereço</h2>
+                        <div class="card">
+                            <div class="card-body py-4">
+                                <p class="card-text fs-5">
+                                    R. Ibituruna, 108<br>
+                                    Maracanã — Rio de Janeiro, RJ<br>
+                                    CEP 20271-110
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bloco de Horários -->
+                    <div>
+                        <h2>Horários de Funcionamento</h2>
+                        <div class="card">
+                            <div class="card-body py-4">
+                                <p class="card-text fs-5">Segunda a Quinta: 18h às 23h.</p>
+                                <p class="card-text fs-5">Sexta a Domingo: 18h às 00h.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Coluna da Direita (Mapa) -->
+                <div class="col-md-6">
+                    <h2>Localização</h2>
+                    <!-- Embed do Google Maps -->
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d790.0818695956832!2d-43.221926904217916!3d-22.91210966729678!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x997e57963eedf3%3A0xaf52199fd71ffebb!2sUniversidade%20Veiga%20de%20Almeida%20-%20Campus%20Tijuca!5e1!3m2!1spt-BR!2sbr!4v1782076749592!5m2!1spt-BR!2sbr"
+                        class="w-100" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+
+            </div>
+
+            <!-- ↑ aqui fecha a row corretamente -->
+
+            <!-- MUDANÇA 8: Bloco social agora está FORA da row, com sua própria seção centralizada.
+                 Usei "btn-warning" temporariamente (classe que já existe no seu CSS e
+                 fica dourada/marrom do tema). Depois você decide se troca por uma
+                 classe .btn-social customizada. -->
+            <div class="text-center my-5">
+                <h2>Envie uma mensagem aos mensageiros</h2>
+                <div class="d-flex justify-content-center flex-wrap gap-3 mt-3">
+                    <a href="#" class="btn btn-warning rounded-pill">Instagram</a>
+                    <a href="#" class="btn btn-warning rounded-pill">Facebook</a>
+                    <a href="#" class="btn btn-warning rounded-pill">X</a>
+                    <a href="#" class="btn btn-warning rounded-pill">WhatsApp</a>
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- MUDANÇA 9: Footer do grupo adicionado pra ficar coerente com as outras páginas. -->
+    <footer>Feito por Michael Nascimento - Yvin Oliveira - Roger Prado</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

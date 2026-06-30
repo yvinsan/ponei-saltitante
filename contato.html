@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="img/background/fav-icon.png">
+  <title>Envie um Corvo</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/estilo.css?v=5">
+
+  <style>
+    body { display: flex; flex-direction: column; min-height: 100vh; }
+    main { flex: 1; }
+  </style>
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+
+      <a class="navbar-brand" href="index.html">🍺 O Pônei Saltitante</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+        aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">A Taverna</a></li>
+          <li class="nav-item"><a class="nav-link" href="cardapio.html">O Banquete</a></li>
+          <li class="nav-item"><a class="nav-link" href="sobre.html">Nossa Saga</a></li>
+          <li class="nav-item"><a class="nav-link" href="localizacao.html">O Mapa da Terra Média</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="contato.html">Envie um Corvo</a></li>
+          <li class="nav-item"><a class="nav-link" href="eventos.html">Galeria de Eventos</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+
+  <main>
+    <div class="container my-5">
+
+      <h1>Envie um Corvo</h1>
+      <p class="text-center lead mb-5">As mensagens chegam a tempo — ou não chegam</p>
+
+      <div id="msgConfirmacao" style="display:none;" class="alert mt-3"></div>
+
+      <div class="row g-4">
+
+        <div class="col-md-7">
+          <div class="card">
+            <div class="card-body p-4">
+              <p class="card-text fs-5">Tem uma dúvida, sugestão ou quer fazer uma reserva? Mande seu corvo!</p>
+              <button type="button" class="btn btn-warning btn-lg" data-bs-toggle="modal" data-bs-target="#modalContato">
+                Enviar Corvo 🐦‍⬛
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-5">
+          <div class="card">
+            <div class="card-body p-4">
+              <h5 class="card-title">Informações de Contato</h5>
+              <p class="card-text">
+                🕯️ Ter a Dom — 18h às 00h
+              </p>
+              <p class="card-text">
+                📞 (21) 99999-9999
+              </p>
+              <p class="card-text">
+                ✉️ contato@poneisaltitante.com
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Modal do formulário de contato -->
+      <div class="modal fade" id="modalContato" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content" style="background-color: #F5E6D3;">
+            <div class="modal-header" style="background-color: #3E2723; border: none;">
+              <h5 class="modal-title" style="color: #C9A961;">Envie um Corvo</h5>
+              <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body p-4">
+              <form action="php/processar_contato.php" method="POST" id="formContato">
+                <div class="mb-3">
+                  <label for="nome" class="form-label">Nome</label>
+                  <input type="text" class="form-control" id="nome" name="nome">
+                </div>
+                <div class="mb-3">
+                  <label for="email" class="form-label">E-mail</label>
+                  <input type="email" class="form-control" id="email" name="email">
+                </div>
+                <div class="mb-3">
+                  <label for="assunto" class="form-label">Assunto</label>
+                  <input type="text" class="form-control" id="assunto" name="assunto">
+                </div>
+                <div class="mb-3">
+                  <label for="mensagem" class="form-label">Mensagem</label>
+                  <textarea class="form-control" id="mensagem" name="mensagem" rows="5"></textarea>
+                </div>
+                <button type="submit" class="btn btn-danger">Enviar Corvo 🐦‍⬛</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>Feito por Michael Nascimento - Yvin Oliveira - Roger Prado</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.6.3.min.js"></script>
+  <script>
+    $(document).ready(function () {
+      let url = window.location.search;
+
+      if (url === "?enviado=1") {
+        $("#msgConfirmacao")
+          .addClass("alert-success")
+          .html("🐦‍⬛ Corvo enviado com sucesso! Em breve retornaremos.")
+          .show();
+      }
+
+      if (url === "?enviado=0") {
+        $("#msgConfirmacao")
+          .addClass("alert-danger")
+          .html("❌ Erro ao enviar. Tente novamente.")
+          .show();
+      }
+    });
+  </script>
+
+</body>
+
+</html>

@@ -1,0 +1,372 @@
+:root {
+    --marrom-escuro: #3E2723;
+    --bege: #F5E6D3;
+    --bege-claro: #FAF3E7;
+    --dourado: #C9A961;
+    --vermelho-fogo: #B22222;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    color: var(--marrom-escuro);
+    background-image: linear-gradient(rgba(250, 243, 231, 0.85), rgba(250, 243, 231, 0.85)), url('../img/background/background-terra-media.png');
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Cinzel', serif;
+}
+
+.navbar-brand {
+    font-family: 'Cinzel', serif;
+    font-weight: 700;
+}
+
+.nav-link {
+    font-family: 'Open Sans', sans-serif;
+}
+
+.navbar {
+    background-color: var(--marrom-escuro);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.navbar-brand {
+    color: var(--dourado);
+}
+
+.navbar .nav-link {
+    color: var(--bege);
+}
+
+.navbar .nav-link.active {
+    color: var(--dourado);
+}
+
+.navbar .nav-link:hover {
+    color: var(--dourado);
+}
+
+.navbar-brand:hover {
+    color: var(--bege);
+}
+
+.navbar-toggler {
+    border-color: var(--dourado);
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23C9A961' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+
+.hero {
+    background-image: linear-gradient(rgba(62, 39, 35, 0.7), rgba(62, 39, 35, 0.7)), url('../img/background/background-hero.png');
+    background-size: cover;
+    background-position: center;
+    color: var(--bege);
+    padding: 8rem 1rem;
+    text-align: center;
+}
+
+.hero h1 {
+    color: var(--dourado);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    margin-bottom: 1.5rem;
+    border: none;
+    padding: 0;
+}
+
+.hero p {
+    color: var(--bege);
+    font-size: 1.25rem;
+    max-width: 700px;
+    margin: 0 auto 2rem auto;
+}
+
+main h1 {
+    color: var(--marrom-escuro);
+    text-align: center;
+    font-size: 2.8rem;
+    margin: 4rem 0 3rem 0;
+    padding-bottom: 1rem;
+    border-bottom: 3px double var(--dourado);
+}
+
+main h2 {
+    background-color: var(--marrom-escuro);
+    color: var(--dourado);
+    text-align: center;
+    padding: 1rem 1.5rem;
+    margin: 3rem 0 2rem 0;
+    border-radius: 4px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+    letter-spacing: 2px;
+}
+
+main h3 {
+    color: var(--marrom-escuro);
+    text-align: center;
+    margin: 2.5rem 0 1.5rem 0;
+    padding: 0.5rem 1rem;
+    border-top: 2px solid var(--dourado);
+    border-bottom: 2px solid var(--dourado);
+    letter-spacing: 1px;
+}
+
+.row {
+    justify-content: center;
+}
+
+.card .card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+.card {
+    background-color: var(--bege);
+    border: none;
+    border-left: 4px solid var(--dourado);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    transition: transform 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-title {
+    color: var(--marrom-escuro);
+    font-family: 'Cinzel', serif;
+}
+
+.card-text {
+    color: var(--marrom-escuro);
+}
+
+.card-text strong {
+    color: var(--vermelho-fogo);
+    font-size: 1.2rem;
+}
+
+.card-flip {
+    background: transparent;
+    border: none;
+    perspective: 1000px;
+    height: 380px;
+    box-shadow: none;
+}
+
+.card-flip-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.7s;
+    transform-style: preserve-3d;
+    -webkit-transform-style: preserve-3d;
+}
+
+.card-flip:hover .card-flip-inner {
+    transform: rotateY(180deg);
+}
+
+.card-flip-front,
+.card-flip-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.card-flip-front {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.card-flip-front .card-img-top {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.card-flip-front .card-body {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(to top, rgba(62, 39, 35, 0.95), rgba(62, 39, 35, 0.7) 70%, transparent);
+    padding: 2rem 1rem 1rem 1rem;
+}
+
+.card-flip-front .card-title {
+    color: var(--bege);
+    text-align: center;
+    margin: 0;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+}
+
+.preco-selo {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background-color: var(--vermelho-fogo);
+    color: var(--bege);
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    font-family: 'Cinzel', serif;
+    font-weight: 700;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+    z-index: 2;
+    letter-spacing: 1px;
+}
+
+.card-flip-back {
+    transform: rotateY(180deg);
+    -webkit-transform: rotateY(180deg);
+    background-size: cover;
+    background-position: center;
+    background-color: var(--bege);
+    border-left: 4px solid var(--dourado);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.card-flip-back::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(245, 230, 211, 0.88);
+}
+
+.card-flip-back-content {
+    position: relative;
+    z-index: 1;
+    padding: 2rem 1.5rem;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    color: var(--marrom-escuro);
+}
+
+.card-flip-back-content h5 {
+    color: var(--marrom-escuro);
+    font-family: 'Cinzel', serif;
+    text-align: center;
+    margin-bottom: 0.5rem;
+    border-bottom: 1px solid var(--dourado);
+    padding-bottom: 0.5rem;
+}
+
+.card-flip-back-content .preco-verso {
+    text-align: center;
+    color: var(--marrom-escuro);
+    font-family: 'Cinzel', serif;
+    font-weight: 700;
+    font-size: 2.2rem;
+    margin: 0;
+    letter-spacing: 2px;
+    text-shadow: 1px 1px 0 var(--dourado), -1px -1px 0 var(--dourado), 1px -1px 0 var(--dourado), -1px 1px 0 var(--dourado);
+}
+
+.card-flip-back-content p {
+    text-align: center;
+    margin: 0;
+    line-height: 1.6;
+    font-size: 1rem;
+}
+
+footer {
+    background-color: var(--marrom-escuro);
+    color: var(--bege);
+    text-align: center;
+    padding: 2rem 1rem;
+    margin-top: 4rem;
+    border-top: 2px solid var(--dourado);
+    letter-spacing: 1px;
+}
+
+.btn-warning {
+    background-color: var(--dourado);
+    border-color: var(--dourado);
+    color: var(--marrom-escuro);
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: all 0.2s ease;
+}
+
+.btn-warning:hover {
+    background-color: var(--marrom-escuro);
+    border-color: var(--dourado);
+    color: var(--dourado);
+}
+
+.btn-danger {
+    background-color: var(--vermelho-fogo);
+    border-color: var(--vermelho-fogo);
+    color: var(--bege);
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: all 0.2s ease;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.btn-danger:hover {
+    background-color: var(--marrom-escuro);
+    border-color: var(--vermelho-fogo);
+    color: var(--vermelho-fogo);
+}
+
+.btn-dark {
+    background-color: var(--marrom-escuro);
+    border-color: var(--marrom-escuro);
+    color: var(--bege);
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: all 0.2s ease;
+}
+
+.btn-dark:hover {
+    background-color: var(--dourado);
+    border-color: var(--dourado);
+    color: var(--marrom-escuro);
+}
+
+.btn-outline-dark {
+    border-color: var(--marrom-escuro);
+    color: var(--marrom-escuro);
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: all 0.2s ease;
+}
+
+.btn-outline-dark:hover {
+    background-color: var(--marrom-escuro);
+    border-color: var(--marrom-escuro);
+    color: var(--bege);
+}
+
+@media (min-width: 1400px) {
+    .container {
+        max-width: 1400px;
+    }
+}
+.btn-filtro-primario.ativo,
+.btn-filtro-secundario.ativo {
+    background-color: var(--dourado);
+    border-color: var(--dourado);
+    color: var(--marrom-escuro);
+}
+
+.hero-com-imagem {
+    background-image: linear-gradient(rgba(62, 39, 35, 0.75), rgba(62, 39, 35, 0.75)), url('../img/background/background-hero-hoje.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}

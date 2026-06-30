@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="img/background/fav-icon.png">
+    <title>O Banquete</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Open+Sans:wght@400;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/estilo.css?v=5">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">🍺 O Pônei Saltitante</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">A Taverna</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="cardapio.html">O
+                            Banquete</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sobre.html">Nossa Saga</a></li>
+                    <li class="nav-item"><a class="nav-link" href="localizacao.html">O Mapa da Terra Média</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contato.html">Envie um Corvo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="eventos.html">Galeria de Eventos</a></li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <main>
+
+        <div class="container my-4">
+
+            <h1>Que a Mesa Esteja Farta 🍔🍺</h1>
+
+            <div class="d-flex flex-wrap gap-2 justify-content-center mb-4">
+                <button class="btn-filtro-primario btn btn-dark" data-filtro="hamburgueres">Hambúrgueres</button>
+                <button class="btn-filtro-primario btn btn-dark" data-filtro="acompanhamentos">Acompanhamentos</button>
+                <button class="btn-filtro-primario btn btn-dark" data-filtro="bebidas">Bebidas</button>
+                <button class="btn-filtro-primario btn btn-dark" data-filtro="sobremesas">Sobremesas</button>
+
+            </div>
+
+            <div class="secao-filtros">
+                <div class="d-flex flex-wrap gap-2 justify-content-center mb-4">
+                    <button class="btn-filtro-secundario btn btn-dark" data-filtro="todos">Todos</button>
+                    <button class="btn-filtro-secundario btn btn-dark" data-filtro="condado">Condado</button>
+                    <button class="btn-filtro-secundario btn btn-dark" data-filtro="rivendell">Rivendell</button>
+                    <button class="btn-filtro-secundario btn btn-dark" data-filtro="gondor">Gondor</button>
+                    <button class="btn-filtro-secundario btn btn-dark" data-filtro="rohan">Rohan</button>
+                    <button class="btn-filtro-secundario btn btn-dark" data-filtro="mordor">Mordor</button>
+                    <button class="btn-filtro-secundario btn btn-dark" data-filtro="erebor">Erebor</button>
+                    <button class="btn-filtro-secundario btn btn-dark" data-filtro="especial">Especial</button>
+                </div>
+            </div>
+
+
+            <section class="secao secao-hamburgueres" data-secao="hamburgueres">
+                <h2>Os Hambúrgueres 🍔</h2>
+
+                <section class="secao-regiao" data-regiao="condado">
+                    <h3>O Condado 🌳</h3>
+                    <div class="row g-4">
+
+                        <div class="col-md-4">
+                            <div class="card-flip">
+                                <div class="card-flip-inner">
+                                    <div class="card-flip-front">
+                                        <img src="img/o-condado/o-bolseiro.png" class="card-img-top"
+                                            alt="Hambúrguer O Bolseiro">
+                                        <div class="preco-selo">R$ 28,00</div>
+                                        <div class="card-body">
+                                            <h5 class="card-title">O Bolseiro</h5>
+                                        </div>
+                                    </div>
+                                    <div class="card-flip-back"
+                                        style="background-image: url('img/o-condado/o-bolseiro.png')">
+                                        <div class="card-flip-back-content">
+                                            <h5>O Bolseiro</h5>
+                                            <p class="preco-verso">R$ 28,00</p>
+                                            <p>Pão brioche artesanal, hambúrguer 160g bovino, queijo prato, alface,
+                                                tomate, maionese da casa.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="card-flip">
+                                <div class="card-flip-inner">
+                                    <div class="card-flip-front">
+                                        <img src="img/o-condado/o-frodo.png" class="card-img-top"
+                                            alt="Hambúrguer O Frodo">
+                                        <div class="preco-selo">R$ 32,00</div>
+                                        <div class="card-body">
+                                            <h5 class="card-title">O Frodo</h5>
+                                        </div>
+                                    </div>
+                                    <div class="card-flip-back"
+                                        style="background-image: url('img/o-condado/o-frodo.png')">
+                                        <div class="card-flip-back-content">
+                                            <h5>O Frodo</h5>
+                                            <p class="preco-verso">R$ 32,00</p>
+                                            <p>Pão brioche, hambúrguer 120g, queijo cheddar inglês, bacon caramelizado,
+                                                cebola roxa, molho barbecue defumado.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="card-flip">
+                                <div class="card-flip-inner">
+                                    <div class="card-flip-front">
+                                        <img src="img/o-condado/o-samwise.png" class="card-img-top"
+                                            alt="Hambúrguer O Samwise">
+                                        <div class="preco-selo">R$ 34,00</div>
+                                        <div class="card-body">
+                                            <h5 class="card-title">O Samwise</h5>
+                                        </div>
+                                    </div>
+                                    <div class="card-flip-back"
+                                        style="background-image: url('img/o-condado/o-samwise.png')">
+                                        <div class="card-flip-back-content">
+                                            <h5>O Samwise</h5>
+                                            <p class="preco-verso">R$ 34,00</p>
+                                            <p>Pão brioche caseiro, hambúrguer 160g, queijo prato, tomates frescos,
+                                                alface, cebola roxa, ervas do jardim, maionese de ervas.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="card-flip">
+                                <div class="card-flip-inner">
+                                    <div class="card-flip-front">
+                                        <img src="img/o-condado/os-tuks.png" class="card-img-top"
+                                            alt="Hambúrguer Os Tuks">
+                                        <div class="preco-selo">R$ 48,00</div>
+                                        <div class="card-body">
+                                            <h5 class="card-title">Os Tuks (Merry &amp; Pippin)</h5>
+                                        </div>
+                                    </div>
+                                    <div class="card-flip-back"
+                                        style="background-image: url('img/o-condado/os-tuks.png')">
+                                        <div class="card-flip-back-content">
+                                            <h5>Os Tuks (Merry &amp; Pippin)</h5>
+                                            <p class="preco-verso">R$ 48,00</p>
+                                            <p>2 mini hambúrgueres 100g, pão brioche, queijo cheddar, bacon, cebola
+                                                caramelizada, picles, molho da casa + porção pequena de batata.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+
+                <section class="secao-regiao" data-regiao="rivendell">
+                    <h3>Rivendell 🏰</h3>
+                    <div class="row g-4">
+
+                        <div class="col-md-4">
+                            <div class="card-flip">
+                                <div class="card-flip-inner">
+                                    <div class="card-flip-front">
+                                        <img src="img/rivendell/o-legolas.png" class="card-img-top"
+                                            alt="Hambúrguer O Legolas">
+                                        <div class="preco-selo">R$ 35,00</div>
+                                        <div class="card-body">
+                                            <h5 class="card-title">O Legolas</h5>
+                                        </div>
+                                    </div>
+                                    <div class="card-flip-back"
+                                        style="background-image: url('img/rivendell/o-legolas.png')">
+                                        <div class="card-flip-back-content">
+                                            <h5>O Legolas</h5>
+                                            <p class="preco-verso">R$ 35,00</p>
+                                            <p>Pão integral de grãos, hambúrguer 140g magro, queijo de cabra, mix de
+                                                folhas, tomate seco, pesto de manjericão.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="card-flip">
+                                <div class="card-flip-inner">
+                                    <div class="card-flip-front">
+                                        <img src="img/rivendell/a-galadriel.png" class="card-img-top"
+                                            alt="Hambúrguer A Galadriel">
+                                        <div class="preco-selo">R$ 38,00</div>
+                                        <div class="card-body">
+                                            <h5 class="card-title">A Galadriel</h5>
+                                        </div>
+                                    </div>
+                                    <div class="card-flip-back"
+                                        style="background-image: url('img/rivendell/a-galadriel.png')">
+                                        <div class="card-flip-back-content">
+                                            <h5>A Galadriel</h5>
+                                            <p class="preco-verso">R$ 38,00</p>
+                                            <p>Pão brioche dourado, hambúrguer 140g, brie derretido, mel trufado, pera
+                                                caramelizada, rúcula, redução de balsâmico.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="card-flip">
+                                <div class="card-flip-inner">
+                                    <div class="card-flip-front">
+                                        <img src="img/rivendell/o-elrond.png" class="card-img-top"
+                                            alt="Hambúrguer O Elrond">
+                                        <div class="preco-selo">R$ 44,00</div>
+                                        <div class="card-body">
+                                            <h5 class="card-title">O Elrond</h5>
+                                        </div>
+                                    </div>
+                                    <div class="card-flip-back"
+                                        style="background-image: url('img/rivendell/o-elrond.png')">
+                                        <div class="card-flip-back-content">
+                                            <h5>O Elrond</h5>
+                                            <p class="preco-verso">R$ 44,00</p>
+                                            <p>Pão brioche dourado, hambúrguer 160g de fraldinha, brie derretido, pera
+                                                caramelizada no vinho branco, rúcula, nozes tostadas, geleia de figo,
+                                                redução de balsâmico.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+
+                <section class="secao-regiao" data-regiao="gondor">
+                    <h3>Gondor ⚔️</h3>
+                    <div class="row g-4">
+
+                        <div class="col-md-4">
+                            <div class="card-flip">
+                                <div class="card-flip-inner">
+                                    <div class="card-flip-front">
+                                        <img src="img/gondor/o-aragorn.png" class="card-img-top"
+                                            alt="Hambúrguer O Aragorn">
+                                        <div class="preco-selo">R$ 42,00</div>
+                                        <div class="card-body">
+                                            <h5 class="card-title">O Aragorn</h5>
+                                        </div>
+                                    </div>
+                                    <div class="card-flip-back"
+                                        style="background-image: url('img/gondor/o-aragorn.png')">
+                                        <div class="card-flip-back-content">
+                                            <h5>O Aragorn</h5>
+                                            <p class="preco-verso">R$ 42,00</p>
+                                            <p>Pão australiano, dois hambúrgueres 160g premium, gorgonzola, bacon
+                                                crocante, cebola caramelizada, rúcula, maionese de alho assado.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="card-flip">
+                                <div class="card-flip-inner">
+                                    <div class="card-flip-front">
+                                        <img src="img/gondor/o-boromir.png" class="card-img-top"
+                                            alt="Hambúrguer O Boromir">
+                                        <div class="preco-selo">R$ 38,00</div>
+                                        <div class="card-body">
+                                            <h5 class="card-title">O Boromir</h5>
+                                        </div>
+                                    </div>
+                                    <div class="card-flip-back"
+                                        style="background-image: url('img/gondor/o-boromir.png')">
+                                        <div class="card-flip-back-content">
+                                            <h5>O Boromir</h5>
+                                            <p class="preco-verso">R$ 38,00</p>
+                                            <p>Pão de fermentação natural, hambúrguer 200g de costela, provolone
+                                                derretido, cogumelos paris na manteiga, cebola crispy, mostarda dijon.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+
+                <section class="secao-regiao" data-regiao="rohan">
+                    <h3>Rohan 🐎</h3>
+                    <div class="row g-4">
+
+                        <div class="col-md-4">
+                            <div class="card-flip">
+                                <div class="card-flip-inner">
+                                    <div class="card-flip-front">
+                                        <img src="img/rohan/o-theoden.png" class="card-img-top"
+                                            alt="Hambúrguer O Théoden">
+                                        <div class="preco-selo">R$ 36,00</div>
+                                        <div class="card-body">
+                                            <h5 class="card-title">O Théoden</h5>
+                                        </div>
+                                    </div>
+                                    <div class="card-flip-back"
+                                        style="background-image: url('img/rohan/o-theoden.png')">
+                                        <div class="card-flip-back-content">
+                                            <h5>O Théoden</h5>
+                                            <p class="preco-verso">R$ 36,00</p>
+                                            <p>Pão rústico de batata, hambúrguer 180g, queijo coalho grelhado, bacon,
+                                                cebola roxa em conserva, geleia de pimenta, maionese de ervas.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="card-flip">
+                                <div class="card-flip-inner">
+                                    <div class="card-flip-front">
+                                        <img src="img/rohan/o-eomer.png" class="card-img-top" alt="Hambúrguer O Éomer">
+                                        <div class="preco-selo">R$ 34,00</div>
+                                        <div class="card-body">
+                                            <h5 class="card-title">O Éomer</h5>
+                                        </div>
+                                    </div>
+                                    <div class="card-flip-back" style="background-image: url('img/rohan/o-eomer.png')">
+                                        <div class="card-flip-back-content">
+                                            <h5>O Éomer</h5>
+                                            <p class="preco-verso">R$ 34,00</p>
+                                            <p>Pão australiano, hambúrguer 160g, emmental, cebola caramelizada no vinho
+                                                tinto, picles artesanal, mostarda e mel.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+
+                <section class="secao-regiao" data-regiao="mordor">
+                    <h3>Mordor 🔥</h3>
+                    <div class="row g-4">
+
+                        <div class="col-md-4">
+                            <div class="card-flip">
+                                <div class="card-flip-inner">
+                                    <div class="card-flip-front">
+                                        <img src="img/mordor/o-sauron.png" class="card-img-top"
+                                            alt="Hambúrguer O Sauron">
+                                        <div class="preco-selo">R$ 40,00</div>
+                                        <div class="card-body">
+                                            <h5 class="card-title">O Sauron</h5>
+                                        </div>
+                                    </div>
+                                    <div class="card-flip-back"
+                                        style="background-image: url('img/mordor/o-sauron.png')">
+                                        <div class="card-flip-back-content">
+                                            <h5>O Sauron</h5>
+                                            <p class="preco-verso">R$ 40,00</p>
+                                            <p>Pão preto (tinta de lula), hambúrguer 180g picante, cheddar, jalapeño,
+                                                cebola crispy, molho da casa apimentado.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="card-flip">
+                                <div class="card-flip-inner">
+                                    <div class="card-flip-front">
+                                        <img src="img/mordor/o-olho-de-sauron.png" class="card-img-top"
+                                            alt="Hambúrguer O Olho de Sauron">
+                                        <div class="preco-selo">R$ 36,00</div>
+                                        <div class="card-body">
+                                            <h5 class="card-title">O Olho de Sauron</h5>
+                                        </div>
+                                    </div>
+                                    <div class="card-flip-back"
+                                        style="background-image: url('img/mordor/o-olho-de-sauron.png')">
+                                        <div class="card-flip-back-content">
+                                            <h5>O Olho de Sauron</h5>
+                                            <p class="preco-verso">R$ 36,00</p>
+                                            <p>Pão de beterraba, hambúrguer 160g, gouda defumado, pimenta dedo-de-moça,
+                                                bacon, geleia de pimenta vermelha.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+
+                <section class="secao-regiao" data-regiao="erebor">
+                    <h3>Erebor ⛰️</h3>
+                    <div class="row g-4">
+
+                        <div class="col-md-4">
+                            <div class="card-flip">
+                                <div class="card-flip-inner">
+                                    <div class="card-flip-front">
+                                        <img src="img/erebor/o-gimli.png" class="card-img-top" alt="Hambúrguer O Gimli">
+                                        <div class="preco-selo">R$ 45,00</div>
+                                        <div class="card-body">
+                                            <h5 class="card-title">O Gimli</h5>
+                                        </div>
+                                    </div>
+                                    <div class="card-flip-back" style="background-image: url('img/erebor/o-gimli.png')">
+                                        <div class="card-flip-back-content">
+                                            <h5>O Gimli</h5>
+                                            <p class="preco-verso">R$ 45,00</p>
+                                            <p>Pão australiano, dois hambúrgueres 180g, cheddar duplo, bacon farto,
+                                                onion rings, molho barbecue da casa.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="card-flip">
+                                <div class="card-flip-inner">
+                                    <div class="card-flip-front">
+                                        <img src="img/erebor/o-thorin.png" class="card-img-top"
+                                            alt="Hambúrguer O Thorin">
+                                        <div class="preco-selo">R$ 42,00</div>
+                                        <div class="card-body">
+                                            <h5 class="card-title">O Thorin</h5>
+                                        </div>
+                                    </div>
+                                    <div class="card-flip-back"
+                                        style="background-image: url('img/erebor/o-thorin.png')">
+                                        <div class="card-flip-back-content">
+                                            <h5>O Thorin</h5>
+                                            <p class="preco-verso">R$ 42,00</p>
+                                            <p>Pão rústico, hambúrguer 200g, queijo prato, costela desfiada, cebola
+                                                caramelizada, molho barbecue defumado.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+
+                <section class="secao-regiao" data-regiao="especial">
+                    <h3>Especial da Terra Média 🧙</h3>
+                    <div class="row g-4">
+
+                        <div class="col-md-4">
+                            <div class="card-flip">
+                                <div class="card-flip-inner">
+                                    <div class="card-flip-front">
+                                        <img src="img/especial/o-gandalf.png" class="card-img-top"
+                                            alt="Hambúrguer O Gandalf">
+                                        <div class="preco-selo">R$ 50,00</div>
+                                        <div class="card-body">
+                                            <h5 class="card-title">O Gandalf</h5>
+                                        </div>
+                                    </div>
+                                    <div class="card-flip-back"
+                                        style="background-image: url('img/especial/o-gandalf.png')">
+                                        <div class="card-flip-back-content">
+                                            <h5>O Gandalf</h5>
+                                            <p class="preco-verso">R$ 50,00</p>
+                                            <p>Pão brioche, hambúrguer 200g wagyu, brie derretido, bacon caramelizado,
+                                                cogumelos shitake, cebola caramelizada, geleia de damasco, maionese
+                                                trufada.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+
+            </section>
+
+
+            <section class="">
+                <h2>Para Acompanhar 🍽️</h2>
+
+                <section class="secao secao-acompanhamentos" data-secao="acompanhamentos">
+                    <h3>Acompanhamentos 🍟</h3>
+                    <div class="row g-4">
+
+                        <div class="col-md-4">
+                            <div class="card-flip">
+                                <div class="card-flip-inner">
+                                    <div class="card-flip-front">
+                                        <img src="img/para-acompanhar/acompanhamentos/batatas-do-condado.png"
+                                            class="card-img-top" alt="Batatas do Condado">
+                                        <div class="preco-selo">R$ 18,00</div>
+                                        <div class="card-body">
+                                            <h5 class="card-title">Batatas do Condado</h5>
+                                        </div>
+                                    </div>
+                                    <div class="card-flip-back"
+                                        style="background-image: url('img/para-acompanhar/acompanhamentos/batatas-do-condado.png')">
+                                        <div class="card-flip-back-content">
+                                            <h5>Batatas do Condado</h5>
+                                            <p class="preco-verso">R$ 18,00</p>
+                                            <p>Porção generosa de batatas fritas crocantes, douradas e temperadas com
+                                                sal e ervas.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="card-flip">
+                                <div class="card-flip-inner">
+                                    <div class="card-flip-front">
+                                        <img src="img/para-acompanhar/acompanhamentos/aneis-de-sauron.png"
+                                            class="card-img-top" alt="Anéis de Sauron">
+                                        <div class="preco-selo">R$ 22,00</div>
+                                        <div class="card-body">
+                                            <h5 class="card-title">Anéis de Sauron</h5>
+                                        </div>
+                                    </div>
+                                    <div class="card-flip-back"
+                                        style="background-image: url('img/para-acompanhar/acompanhamentos/aneis-de-sauron.png')">
+                                        <div class="card-flip-back-content">
+                                            <h5>Anéis de Sauron</h5>
+                                            <p class="preco-verso">R$ 22,00</p>
+                                            <p>Onion rings empanados, fritos até ficarem dourados e crocantes por fora,
+                                                macios por dentro.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="card-flip">
+                                <div class="card-flip-inner">
+                                    <div class="card-flip-front">
+                                        <img src="img/para-acompanhar/acompanhamentos/cogumelos-de-bri.png"
+                                            class="card-img-top" alt="Cogumelos de Bri">
+                                        <div class="preco-selo">R$ 24,00</div>
+                                        <div class="card-body">
+                                            <h5 class="card-title">Cogumelos de Bri</h5>
+                                        </div>
+                                    </div>
+                                    <div class="card-flip-back"
+                                        style="background-image: url('img/para-acompanhar/acompanhamentos/cogumelos-de-bri.png')">
+                                        <div class="card-flip-back-content">
+                                            <h5>Cogumelos de Bri</h5>
+                                            <p class="preco-verso">R$ 24,00</p>
+                                            <p>Cogumelos paris salteados na manteiga com alho e ervas finas.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="card-flip">
+                                <div class="card-flip-inner">
+                                    <div class="card-flip-front">
+                                        <img src="img/para-acompanhar/acompanhamentos/pao-do-hobbit.png"
+                                            class="card-img-top" alt="Pão do Hobbit">
+                                        <div class="preco-selo">R$ 12,00</div>
+                                        <div class="card-body">
+                                            <h5 class="card-title">Pão do Hobbit</h5>
+                                        </div>
+                                    </div>
+                                    <div class="card-flip-back"
+                                        style="background-image: url('img/para-acompanhar/acompanhamentos/pao-do-hobbit.png')">
+                                        <div class="card-flip-back-content">
+                                            <h5>Pão do Hobbit</h5>
+                                            <p class="preco-verso">R$ 12,00</p>
+                                            <p>Pão artesanal quentinho, servido com manteiga da casa.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+
+                <section class="secao secao-bebidas" data-secao="bebidas">
+                    <h3>Bebidas 🍺</h3>
+                    <div class="row g-4">
+
+                        <div class="col-md-4">
+                            <div class="card-flip">
+                                <div class="card-flip-inner">
+                                    <div class="card-flip-front">
+                                        <img src="img/para-acompanhar/bebidas/cerveja-do-ponei.png" class="card-img-top"
+                                            alt="Cerveja do Pônei">
+                                        <div class="preco-selo">R$ 12,00</div>
+                                        <div class="card-body">
+                                            <h5 class="card-title">Cerveja do Pônei</h5>
+                                        </div>
+                                    </div>
+                                    <div class="card-flip-back"
+                                        style="background-image: url('img/para-acompanhar/bebidas/cerveja-do-ponei.png')">
+                                        <div class="card-flip-back-content">
+                                            <h5>Cerveja do Pônei</h5>
+                                            <p class="preco-verso">R$ 12,00</p>
+                                            <p>Refrigerante gelado servido em caneco de taverna.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="card-flip">
+                                <div class="card-flip-inner">
+                                    <div class="card-flip-front">
+                                        <img src="img/para-acompanhar/bebidas/hidromel-do-condado.png"
+                                            class="card-img-top" alt="Hidromel do Condado">
+                                        <div class="preco-selo">R$ 14,00</div>
+                                        <div class="card-body">
+                                            <h5 class="card-title">Hidromel do Condado</h5>
+                                        </div>
+                                    </div>
+                                    <div class="card-flip-back"
+                                        style="background-image: url('img/para-acompanhar/bebidas/hidromel-do-condado.png')">
+                                        <div class="card-flip-back-content">
+                                            <h5>Hidromel do Condado</h5>
+                                            <p class="preco-verso">R$ 14,00</p>
+                                            <p>Suco de laranja natural adoçado com mel de flores silvestres.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="card-flip">
+                                <div class="card-flip-inner">
+                                    <div class="card-flip-front">
+                                        <img src="img/para-acompanhar/bebidas/pocao-de-galadriel.png"
+                                            class="card-img-top" alt="Poção de Galadriel">
+                                        <div class="preco-selo">R$ 16,00</div>
+                                        <div class="card-body">
+                                            <h5 class="card-title">Poção de Galadriel</h5>
+                                        </div>
+                                    </div>
+                                    <div class="card-flip-back"
+                                        style="background-image: url('img/para-acompanhar/bebidas/pocao-de-galadriel.png')">
+                                        <div class="card-flip-back-content">
+                                            <h5>Poção de Galadriel</h5>
+                                            <p class="preco-verso">R$ 16,00</p>
+                                            <p>Vitamina cremosa de morango com banana, refrescante e nutritiva.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="card-flip">
+                                <div class="card-flip-inner">
+                                    <div class="card-flip-front">
+                                        <img src="img/para-acompanhar/bebidas/sangue-de-mordor.png" class="card-img-top"
+                                            alt="Sangue de Mordor">
+                                        <div class="preco-selo">R$ 14,00</div>
+                                        <div class="card-body">
+                                            <h5 class="card-title">Sangue de Mordor</h5>
+                                        </div>
+                                    </div>
+                                    <div class="card-flip-back"
+                                        style="background-image: url('img/para-acompanhar/bebidas/sangue-de-mordor.png')">
+                                        <div class="card-flip-back-content">
+                                            <h5>Sangue de Mordor</h5>
+                                            <p class="preco-verso">R$ 14,00</p>
+                                            <p>Suco de uva integral, encorpado e gelado.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="card-flip">
+                                <div class="card-flip-inner">
+                                    <div class="card-flip-front">
+                                        <img src="img/para-acompanhar/bebidas/agua-da-fonte-de-rivendell.png"
+                                            class="card-img-top" alt="Água da Fonte de Rivendell">
+                                        <div class="preco-selo">R$ 6,00</div>
+                                        <div class="card-body">
+                                            <h5 class="card-title">Água da Fonte de Rivendell</h5>
+                                        </div>
+                                    </div>
+                                    <div class="card-flip-back"
+                                        style="background-image: url('img/para-acompanhar/bebidas/agua-da-fonte-de-rivendell.png')">
+                                        <div class="card-flip-back-content">
+                                            <h5>Água da Fonte de Rivendell</h5>
+                                            <p class="preco-verso">R$ 6,00</p>
+                                            <p>Água mineral pura, com ou sem gás.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+
+                <section class="secao secao-sobremesas" data-secao="sobremesas">
+                    <h3>Sobremesas 🍰</h3>
+                    <div class="row g-4">
+
+                        <div class="col-md-4">
+                            <div class="card-flip">
+                                <div class="card-flip-inner">
+                                    <div class="card-flip-front">
+                                        <img src="img/para-acompanhar/sobremesas/lembas.png" class="card-img-top"
+                                            alt="Lembas">
+                                        <div class="preco-selo">R$ 16,00</div>
+                                        <div class="card-body">
+                                            <h5 class="card-title">Lembas</h5>
+                                        </div>
+                                    </div>
+                                    <div class="card-flip-back"
+                                        style="background-image: url('img/para-acompanhar/sobremesas/lembas.png')">
+                                        <div class="card-flip-back-content">
+                                            <h5>Lembas</h5>
+                                            <p class="preco-verso">R$ 16,00</p>
+                                            <p>Cookies amanteigados crocantes por fora e macios por dentro, embrulhados
+                                                em folha verde.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="card-flip">
+                                <div class="card-flip-inner">
+                                    <div class="card-flip-front">
+                                        <img src="img/para-acompanhar/sobremesas/doce-do-hobbit.png"
+                                            class="card-img-top" alt="Doce do Hobbit">
+                                        <div class="preco-selo">R$ 14,00</div>
+                                        <div class="card-body">
+                                            <h5 class="card-title">Doce do Hobbit</h5>
+                                        </div>
+                                    </div>
+                                    <div class="card-flip-back"
+                                        style="background-image: url('img/para-acompanhar/sobremesas/doce-do-hobbit.png')">
+                                        <div class="card-flip-back-content">
+                                            <h5>Doce do Hobbit</h5>
+                                            <p class="preco-verso">R$ 14,00</p>
+                                            <p>Brownie quentinho de chocolate servido com bola de sorvete de creme.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="card-flip">
+                                <div class="card-flip-inner">
+                                    <div class="card-flip-front">
+                                        <img src="img/para-acompanhar/sobremesas/tarte-da-vovo-sacola.png"
+                                            class="card-img-top" alt="Tarte da Vovó Sacola">
+                                        <div class="preco-selo">R$ 18,00</div>
+                                        <div class="card-body">
+                                            <h5 class="card-title">Tarte da Vovó Sacola</h5>
+                                        </div>
+                                    </div>
+                                    <div class="card-flip-back"
+                                        style="background-image: url('img/para-acompanhar/sobremesas/tarte-da-vovo-sacola.png')">
+                                        <div class="card-flip-back-content">
+                                            <h5>Tarte da Vovó Sacola</h5>
+                                            <p class="preco-verso">R$ 18,00</p>
+                                            <p>Torta de maçã com canela e massa folhada, receita de família dos Sacola.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <footer>Feito por Michael Nascimento - Yvin Oliveira - Roger Prado</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/cardapio.js"></script>
+
+</body>
+
+</html>
